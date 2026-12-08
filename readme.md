@@ -20,7 +20,7 @@ Sesuai dengan isi folder proyek (`EKSPERIMEN FINAL`), berikut adalah daftar file
 EKSPERIMEN FINAL/
 ├── dataset_kalimantan_spasial_harian.csv   # Dataset harian bersih (4.199 hari) siap latih
 ├── eksperimen.ipynb                        # Notebook utama berisi seluruh kode program dan grafik
-├── fire_archive_SV-C2_831865.csv           # Dataset mentah arsip satelit dari NASA FIRMS
+├── fire_archive_SV-C2_831865.rar           # Dataset mentah arsip satelit dari NASA FIRMS
 └── README.md                               # Dokumentasi panduan proyek ini
 ```
 
